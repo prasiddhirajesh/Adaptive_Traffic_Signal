@@ -1,0 +1,102 @@
+2025-11-10 17:15:14,788 [INFO] \U0001f680 Sensor Node started with Sliding Window + Logging
+2025-11-10 17:15:14,790 [INFO] Sensor Node started for Junction 1 \u2192 ('127.0.0.1', 5051)
+2025-11-10 17:15:16,850 [ERROR] Failed to fetch counts: HTTPConnectionPool(host='127.0.0.1', port=5055): Read timed out. (read timeout=2.0)
+2025-11-10 17:15:16,850 [WARNING] Zero data detected (1/5)
+2025-11-10 17:15:16,852 [INFO] Sending window: seq=0 \u2192 seq=3
+2025-11-10 17:15:16,853 [INFO] Sent seq=0 | 0 vehicles
+2025-11-10 17:15:16,853 [INFO] Sent seq=1 | 0 vehicles
+2025-11-10 17:15:16,854 [INFO] Sent seq=2 | 0 vehicles
+2025-11-10 17:15:16,884 [INFO] Sent seq=3 | 0 vehicles
+2025-11-10 17:15:18,886 [WARNING] Retransmitting lost packets: [0, 1, 2, 3]
+2025-11-10 17:15:18,887 [INFO] Sent seq=0 | 0 vehicles
+2025-11-10 17:15:18,888 [INFO] Sent seq=1 | 0 vehicles
+2025-11-10 17:15:18,888 [INFO] Sent seq=2 | 0 vehicles
+2025-11-10 17:15:18,889 [WARNING] Packet seq=3 lost (simulated)
+2025-11-10 17:15:20,891 [WARNING] Retransmitting lost packets: [0, 1, 2, 3]
+2025-11-10 17:15:20,893 [INFO] Sent seq=0 | 0 vehicles
+2025-11-10 17:15:20,893 [INFO] Sent seq=1 | 0 vehicles
+2025-11-10 17:15:20,894 [INFO] Sent seq=2 | 0 vehicles
+2025-11-10 17:15:20,894 [INFO] Sent seq=3 | 0 vehicles
+2025-11-10 17:15:22,895 [WARNING] Retransmitting lost packets: [0, 1, 2, 3]
+2025-11-10 17:15:22,895 [WARNING] Packet seq=0 dropped permanently after 3 retries
+2025-11-10 17:15:22,897 [WARNING] Packet seq=1 dropped permanently after 3 retries
+2025-11-10 17:15:22,897 [WARNING] Packet seq=2 dropped permanently after 3 retries
+2025-11-10 17:15:22,897 [WARNING] Packet seq=3 lost (simulated)
+2025-11-10 17:15:24,899 [WARNING] Retransmitting lost packets: [3]
+2025-11-10 17:15:24,900 [INFO] Sent seq=3 | 0 vehicles
+2025-11-10 17:15:26,901 [WARNING] Retransmitting lost packets: [3]
+2025-11-10 17:15:26,901 [WARNING] Packet seq=3 dropped permanently after 3 retries
+2025-11-10 17:15:32,928 [ERROR] Failed to fetch counts: HTTPConnectionPool(host='127.0.0.1', port=5055): Read timed out. (read timeout=2.0)
+2025-11-10 17:15:32,930 [WARNING] Zero data detected (2/5)
+2025-11-10 17:15:32,930 [INFO] Sending window: seq=4 \u2192 seq=7
+2025-11-10 17:15:32,932 [INFO] Sent seq=4 | 0 vehicles
+2025-11-10 17:15:32,932 [INFO] Sent seq=5 | 0 vehicles
+2025-11-10 17:15:32,932 [INFO] Sent seq=6 | 0 vehicles
+2025-11-10 17:15:32,933 [INFO] Sent seq=7 | 0 vehicles
+2025-11-10 17:15:34,935 [WARNING] Retransmitting lost packets: [4, 5, 6, 7]
+2025-11-10 17:15:34,935 [WARNING] Packet seq=4 lost (simulated)
+2025-11-10 17:15:34,936 [INFO] Sent seq=5 | 0 vehicles
+2025-11-10 17:15:34,937 [INFO] Sent seq=6 | 0 vehicles
+2025-11-10 17:15:34,937 [INFO] Sent seq=7 | 0 vehicles
+2025-11-10 17:15:36,939 [WARNING] Retransmitting lost packets: [4, 5, 6, 7]
+2025-11-10 17:15:36,940 [INFO] Sent seq=4 | 0 vehicles
+2025-11-10 17:15:36,941 [INFO] Sent seq=5 | 0 vehicles
+2025-11-10 17:15:36,942 [INFO] Sent seq=6 | 0 vehicles
+2025-11-10 17:15:36,942 [INFO] Sent seq=7 | 0 vehicles
+2025-11-10 17:15:38,944 [WARNING] Retransmitting lost packets: [4, 5, 6, 7]
+2025-11-10 17:15:38,945 [WARNING] Packet seq=5 dropped permanently after 3 retries
+2025-11-10 17:15:38,945 [WARNING] Packet seq=6 dropped permanently after 3 retries
+2025-11-10 17:15:38,945 [WARNING] Packet seq=7 dropped permanently after 3 retries
+2025-11-10 17:15:38,946 [INFO] Sent seq=4 | 0 vehicles
+2025-11-10 17:15:40,947 [WARNING] Retransmitting lost packets: [4]
+2025-11-10 17:15:40,948 [WARNING] Packet seq=4 dropped permanently after 3 retries
+2025-11-10 17:15:46,965 [ERROR] Failed to fetch counts: HTTPConnectionPool(host='127.0.0.1', port=5055): Read timed out. (read timeout=2.0)
+2025-11-10 17:15:46,966 [WARNING] Zero data detected (3/5)
+2025-11-10 17:15:46,966 [INFO] Sending window: seq=8 \u2192 seq=11
+2025-11-10 17:15:46,967 [INFO] Sent seq=8 | 0 vehicles
+2025-11-10 17:15:46,967 [WARNING] Packet seq=9 lost (simulated)
+2025-11-10 17:15:46,967 [INFO] Sent seq=10 | 0 vehicles
+2025-11-10 17:15:46,968 [INFO] Sent seq=11 | 0 vehicles
+2025-11-10 17:15:48,969 [WARNING] Retransmitting lost packets: [8, 9, 10, 11]
+2025-11-10 17:15:48,969 [INFO] Sent seq=8 | 0 vehicles
+2025-11-10 17:15:48,970 [INFO] Sent seq=9 | 0 vehicles
+2025-11-10 17:15:48,972 [INFO] Sent seq=10 | 0 vehicles
+2025-11-10 17:15:48,972 [INFO] Sent seq=11 | 0 vehicles
+2025-11-10 17:15:50,973 [WARNING] Retransmitting lost packets: [8, 9, 10, 11]
+2025-11-10 17:15:50,974 [INFO] Sent seq=8 | 0 vehicles
+2025-11-10 17:15:50,974 [INFO] Sent seq=9 | 0 vehicles
+2025-11-10 17:15:50,975 [INFO] Sent seq=10 | 0 vehicles
+2025-11-10 17:15:50,975 [INFO] Sent seq=11 | 0 vehicles
+2025-11-10 17:15:52,977 [WARNING] Retransmitting lost packets: [8, 9, 10, 11]
+2025-11-10 17:15:52,977 [WARNING] Packet seq=8 dropped permanently after 3 retries
+2025-11-10 17:15:52,978 [WARNING] Packet seq=10 dropped permanently after 3 retries
+2025-11-10 17:15:52,978 [WARNING] Packet seq=11 dropped permanently after 3 retries
+2025-11-10 17:15:52,979 [INFO] Sent seq=9 | 0 vehicles
+2025-11-10 17:15:54,979 [WARNING] Retransmitting lost packets: [9]
+2025-11-10 17:15:54,980 [WARNING] Packet seq=9 dropped permanently after 3 retries
+2025-11-10 17:16:01,020 [ERROR] Failed to fetch counts: HTTPConnectionPool(host='127.0.0.1', port=5055): Read timed out. (read timeout=2.0)
+2025-11-10 17:16:01,020 [WARNING] Zero data detected (4/5)
+2025-11-10 17:16:01,021 [INFO] Sending window: seq=12 \u2192 seq=15
+2025-11-10 17:16:01,022 [INFO] Sent seq=12 | 0 vehicles
+2025-11-10 17:16:01,022 [INFO] Sent seq=13 | 0 vehicles
+2025-11-10 17:16:01,023 [INFO] Sent seq=14 | 0 vehicles
+2025-11-10 17:16:01,024 [INFO] Sent seq=15 | 0 vehicles
+2025-11-10 17:16:03,025 [WARNING] Retransmitting lost packets: [12, 13, 14, 15]
+2025-11-10 17:16:03,026 [INFO] Sent seq=12 | 0 vehicles
+2025-11-10 17:16:03,026 [INFO] Sent seq=13 | 0 vehicles
+2025-11-10 17:16:03,027 [INFO] Sent seq=14 | 0 vehicles
+2025-11-10 17:16:03,028 [INFO] Sent seq=15 | 0 vehicles
+2025-11-10 17:16:05,030 [WARNING] Retransmitting lost packets: [12, 13, 14, 15]
+2025-11-10 17:16:05,031 [INFO] Sent seq=12 | 0 vehicles
+2025-11-10 17:16:05,032 [INFO] Sent seq=13 | 0 vehicles
+2025-11-10 17:16:05,032 [INFO] Sent seq=14 | 0 vehicles
+2025-11-10 17:16:05,033 [INFO] Sent seq=15 | 0 vehicles
+2025-11-10 17:16:07,034 [WARNING] Retransmitting lost packets: [12, 13, 14, 15]
+2025-11-10 17:16:07,035 [WARNING] Packet seq=12 dropped permanently after 3 retries
+2025-11-10 17:16:07,035 [WARNING] Packet seq=13 dropped permanently after 3 retries
+2025-11-10 17:16:07,035 [WARNING] Packet seq=14 dropped permanently after 3 retries
+2025-11-10 17:16:07,036 [WARNING] Packet seq=15 dropped permanently after 3 retries
+2025-11-10 17:16:13,052 [ERROR] Failed to fetch counts: HTTPConnectionPool(host='127.0.0.1', port=5055): Read timed out. (read timeout=2.0)
+2025-11-10 17:16:13,052 [WARNING] Zero data detected (5/5)
+2025-11-10 17:16:13,053 [INFO] \U0001f6d1 No activity detected — exiting sensor node.
+2025-11-10 17:16:13,055 [INFO] SUMMARY: {'sent': 48, 'acked': 16, 'retransmitted': 52, 'dropped': 20}
